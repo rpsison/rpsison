@@ -1,22 +1,21 @@
-I build apps, game mods and tools. The code is private, so here is what each project does.
-More at [rembertsison.com](https://rembertsison.com).
+I'm a test engineer in the semiconductor industry, and I build robotics, voice tools and game mods. The code is private, so each project has a page here that explains it.
+The same projects, with a robot arm to play with, are at [rembertsison.com](https://rembertsison.com).
 
-### Now
+### Robotics
 
-**VR robot arm** · Python, C++, MuJoCo
-A Steam Frame controller drives a simulated SO-101 robot arm. It copies your hand while you hold the grip and stops by itself when something goes wrong. Works in simulation; a real arm comes next.
+- **[FrameTeleop](frame-teleop)**: a robot arm you drive from VR
 
-**Claude overlay** · Python, TypeScript
-Claude's answers as faint text over games, films and the browser, with a one-key voice reply. Speech is turned into text on the PC. Working on Windows; a VR version is being built.
+### Voice
 
-**Watch agent** · Monkey C, Python
-Ask your own AI agent a question from a Garmin watch and read the answer on your wrist. Early beta.
+- **[Claude Overlay](claude-overlay)**: an assistant that floats over games
+- **[Overlay VR](overlay-vr)**: the same assistant, inside a headset
+- **[Wrist Agent](wrist-agent)**: your own AI agent on a Garmin watch
 
-**Dark Souls Remastered lighting engine** · HLSL, C++, Python
-A mod that replaces the game's lighting shaders. In progress.
+### Games
 
-### Earlier
+- **[DSR Lighting Engine](lighting-engine)**: new lighting for Dark Souls Remastered
 
-- **Trailing wagon** · C: ultra-wideband positioning for a wagon that follows warehouse workers.
-- **UAV payload delivery**: automatic package drops in a university flight simulator.
-- **Small blockchain** · C++: a mining simulation.
+### From UC Santa Cruz
+
+- **Trailing Wagon**: a wagon that follows warehouse workers. I did sensor fusion and integration.
+- **UAV Payload Delivery**: automatic package drops, added to the class flight simulator.
