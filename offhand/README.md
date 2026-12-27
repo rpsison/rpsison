@@ -12,6 +12,8 @@ I made it so I could work on my projects without leaving the game. It also helps
 
 ## How to use it
 
+Start it from the Windows Start menu: type "offhand" and press Enter. It runs only when you open it.
+
 Home: show the chat. Home again: start talking. Home once more: send.
 
 Page Up and Page Down: switch chats, so each project can have its own. While you're talking, Page Down throws away what you said.
