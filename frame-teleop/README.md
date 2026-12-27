@@ -2,7 +2,9 @@
 
 A robot arm you drive from VR.
 
-![The simulated arm picks up a box and sets it down](arm.jpg)
+[![The simulated arm picks up a box and sets it down](arm.jpg)](https://rembertsison.com/frame-teleop/)
+
+**[Watch the video](https://rembertsison.com/frame-teleop/)**
 
 ## What it does
 

@@ -2,7 +2,9 @@
 
 Keep coding with Claude while you play in VR.
 
-![Inside Half-Life: Alyx, faint text asks whether the tests pass and Claude answers that they do. The player turns to two other chats and back, then picks things up from a table](offhand-vr.jpg)
+[![Inside Half-Life: Alyx, faint text asks whether the tests pass and Claude answers that they do. The player turns to two other chats and back, then picks things up from a table](offhand-vr.jpg)](https://rembertsison.com/offhand-vr/)
+
+**[Watch the video](https://rembertsison.com/offhand-vr/)**
 
 ## What it does
 
@@ -12,11 +14,16 @@ Puts your Claude Code chats inside SteamVR on a Steam Frame, so you can keep bui
 
 Everything is on the left system button. The right one still opens the Steam dashboard.
 
-Tap: show the chat. Tap again: start talking. Tap once more: send.
+| Do this | What happens |
+|---|---|
+| **Tap** | Show the chat |
+| **Tap again** | Start talking |
+| **Tap once more** | Send it |
+| **Double tap** | Go to the next chat |
+| **Double tap while talking** | Throw away what you said |
+| **Hold for a second** | Hide the chat |
 
-Double tap: go to the next chat. While you're talking, it throws away what you said.
-
-Hold for a second: hide the chat.
+It starts and stops with SteamVR.
 
 ## How it works
 

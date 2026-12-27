@@ -14,11 +14,14 @@ I made it so I could work on my projects without leaving the game. It also helps
 
 Start it from the Windows Start menu: type "offhand" and press Enter. It runs only when you open it.
 
-Home: show the chat. Home again: start talking. Home once more: send.
-
-Page Up and Page Down: switch chats, so each project can have its own. While you're talking, Page Down throws away what you said.
-
-End: hide the chat.
+| Do this | What happens |
+|---|---|
+| **Home** | Show the chat |
+| **Home again** | Start talking |
+| **Home once more** | Send it |
+| **Page Up, Page Down** | Switch chats, so each project can have its own |
+| **Page Down while talking** | Throw away what you said |
+| **End** | Hide the chat |
 
 Say "new chat" to start another one, or "end this chat" to close the one on screen.
 
@@ -29,6 +32,10 @@ Answers are faint text that clicks pass straight through. A speech model on the 
 ## Staying out of the way
 
 It opens no game process and sends no key presses. Speech runs at low priority on the processor's efficiency cores, and the model closes half a minute after you stop using it.
+
+## About the picture
+
+It's an illustration, with a made-up request and answer. The Offhand VR page has a real recording.
 
 ## Details
 
