@@ -10,9 +10,19 @@ Puts your Claude Code chats on top of your game. Say what to build next, keep pl
 
 I made it so I could work on my projects without leaving the game. It also helps with anything else, such as a boss you're stuck on.
 
+## How to use it
+
+Home: show the chat. Home again: start talking. Home once more: send.
+
+Page Up and Page Down: switch chats, so each project can have its own. While you're talking, Page Down throws away what you said.
+
+End: hide the chat.
+
+Say "new chat" to start another one, or "end this chat" to close the one on screen.
+
 ## How it works
 
-Answers are faint text that clicks pass straight through. One key brings the text up, then starts and stops listening. A speech model on the PC turns your words into text, so the recording never leaves the machine. With several chats open, two keys switch between them, so each project can have its own.
+Answers are faint text that clicks pass straight through. A speech model on the PC turns your words into text, so the recording never leaves the machine.
 
 ## Staying out of the way
 
