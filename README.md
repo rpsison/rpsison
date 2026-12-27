@@ -17,7 +17,6 @@ A mod that replaces the game's lighting shaders. In progress.
 
 ### Earlier
 
-- **Bakunawa**: design for a survival game set in the Visayas of 1521.
 - **Trailing wagon** · C: ultra-wideband positioning for a wagon that follows warehouse workers.
 - **UAV payload delivery**: automatic package drops in a university flight simulator.
 - **Small blockchain** · C++: a mining simulation.
