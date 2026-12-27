@@ -1,16 +1,18 @@
 # Claude Overlay
 
-An assistant that floats over games.
+Keep coding with Claude while you game.
 
-![Illustration: faint chat text over a game](overlay.svg)
+![Illustration: a coding request and its answer as faint text over a game](overlay.svg)
 
 ## What it does
 
-Claude's answers appear as faint text over whatever is on screen: a game, a film or the browser. Clicks pass straight through it.
+Puts your Claude Code chats on top of your game. Say what to build next, keep playing, and read the result when it's done.
+
+I made it so I could work on my projects without leaving the game. It also helps with anything else, such as a boss you're stuck on.
 
 ## How it works
 
-One key brings the text up, then starts and stops listening. A speech model on the PC turns your words into text, so the recording never leaves the machine. With several chats open, two keys switch between them.
+Answers are faint text that clicks pass straight through. One key brings the text up, then starts and stops listening. A speech model on the PC turns your words into text, so the recording never leaves the machine. With several chats open, two keys switch between them, so each project can have its own.
 
 ## Staying out of the way
 

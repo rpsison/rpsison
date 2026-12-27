@@ -1,12 +1,12 @@
 # Overlay VR
 
-The same assistant, inside a headset.
+Keep coding with Claude while you play in VR.
 
 ![Illustration: the chat text seen through a headset's two lenses](overlay-vr.svg)
 
 ## What it does
 
-Puts the Claude Overlay chat inside SteamVR on a Steam Frame. The left system button shows it and starts listening, and holding the button puts it away.
+Puts your Claude Code chats inside SteamVR on a Steam Frame, so you can keep building while you play, or ask for help with the game. The left system button shows the chat, then starts and stops listening, and holding the button puts it away.
 
 ## How it works
 
@@ -14,6 +14,6 @@ It runs on the PC while SteamVR streams to the headset. Speech, chats and text l
 
 ## Details
 
-Built. Testing on the headset is next. Made with Python, OpenVR. The code is private.
+Works with a simulated headset. Testing on the real one is next. Made with Python, OpenVR. The code is private.
 
 [Project page](https://rembertsison.com/overlay-vr/)

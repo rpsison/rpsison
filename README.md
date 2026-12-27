@@ -7,9 +7,9 @@ The same projects, with a robot arm to play with, are at [rembertsison.com](http
 
 ### Voice
 
-- **[Claude Overlay](claude-overlay)**: an assistant that floats over games
-- **[Overlay VR](overlay-vr)**: the same assistant, inside a headset
-- **[Wrist Agent](wrist-agent)**: your own AI agent on a Garmin watch
+- **[Claude Overlay](claude-overlay)**: keep coding with Claude while you game
+- **[Overlay VR](overlay-vr)**: keep coding with Claude while you play in VR
+- **[Cuff](cuff)**: your own AI agent on a Garmin watch
 
 ### Games
 

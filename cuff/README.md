@@ -1,4 +1,4 @@
-# Wrist Agent
+# Cuff
 
 Your own AI agent on a Garmin watch.
 
@@ -20,4 +20,4 @@ The screens are from Garmin's simulator, with sample questions and answers.
 
 Early beta, running on one watch. Made with Monkey C, Python. The code is private.
 
-[Project page](https://rembertsison.com/wrist-agent/)
+[Project page](https://rembertsison.com/cuff/)
