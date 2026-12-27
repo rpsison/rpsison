@@ -1,4 +1,4 @@
-# Overlay VR
+# Offhand VR
 
 Keep coding with Claude while you play in VR.
 
@@ -10,10 +10,10 @@ Puts your Claude Code chats inside SteamVR on a Steam Frame, so you can keep bui
 
 ## How it works
 
-It runs on the PC while SteamVR streams to the headset. Speech, chats and text layout come straight from the desktop overlay, so improvements there arrive here too.
+It runs on the PC while SteamVR streams to the headset. Speech, chats and text layout come straight from Offhand on the desktop, so improvements there arrive here too.
 
 ## Details
 
 Works with a simulated headset. Testing on the real one is next. Made with Python, OpenVR. The code is private.
 
-[Project page](https://rembertsison.com/overlay-vr/)
+[Project page](https://rembertsison.com/offhand-vr/)

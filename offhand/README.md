@@ -1,4 +1,4 @@
-# Claude Overlay
+# Offhand
 
 Keep coding with Claude while you game.
 
@@ -22,4 +22,4 @@ It opens no game process and sends no key presses. Speech runs at low priority o
 
 Working on my Windows PC. Made with Python, TypeScript. The code is private.
 
-[Project page](https://rembertsison.com/claude-overlay/)
+[Project page](https://rembertsison.com/offhand/)
